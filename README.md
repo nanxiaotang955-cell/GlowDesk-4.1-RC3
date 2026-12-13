@@ -4,6 +4,16 @@
 
 > **预发布候选版（RC3），仅供评估。** Windows 安装包尚未数字签名；未完成多机型实测，也未完成 macOS 验收。请先在非生产测试机试用，不要关闭 Windows 安全防护绕过未知发布者提示。
 
+**适合谁：** 想在 Windows 10 / 11 测试机上评估桌面空间分析和动态桌面效果的人。它不是杀毒软件，也不是系统修复保证。
+
+**先试什么：** 到 [Releases](https://github.com/nanxiaotang955-cell/GlowDesk-4.1-RC3/releases/tag/v4.1.0-rc.3) 下载便携版或安装包，先核对 SHA256，再在非生产测试机上打开。仓库本身只有这份说明，源码在 Release 的源码包里。
+
+![拾光桌面工作台预览](https://github.com/nanxiaotang955-cell/GlowDesk-4.1-RC3/releases/download/v4.1.0-rc.3/preview-home.png)
+
+![C 盘深度清理中心预览](https://github.com/nanxiaotang955-cell/GlowDesk-4.1-RC3/releases/download/v4.1.0-rc.3/preview-cleanup.png)
+
+*以上两张是本仓库 Release 已附带的界面预览图。*
+
 ## 下载
 
 打开本仓库的 **Releases** 页面，下载：
